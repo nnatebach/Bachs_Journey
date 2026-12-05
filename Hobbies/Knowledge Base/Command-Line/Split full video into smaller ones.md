@@ -23,7 +23,7 @@
 	Compiling TypeScript Files
 	```
 
-3. Create `split_chapters_part[].sh` using Claude
+3. Create `split_chapters_part[].sh` using Claude / Gemini
 	1. Provide Claude with the `.json` transcript file we created in Step 1 and the `content.txt` file we created in Step 2
 	2. Split video based on timestamps
 		Claude prompt
@@ -60,7 +60,7 @@
 		echo "Done. Files are in ./$OUT"
 		```
 
-3. Generate the split videos
+4. Generate the split videos
 	- Scenario 1: We have one long video which consists of multiple chapters
 		```shell
 		#!/bin/bash
@@ -132,10 +132,13 @@
 		echo "All requested parts finished. Chapters are in ./chapters"
 		```
 
-
-3. Generated videos
+4. Generated videos
 	The videos that are split upon timestamps will be generated inside the folder **chapters**
 
+```shell
+chmod +x split_chapters-v2.sh
+// Make the file executable
+```
 
 ## Pausing or Stopping and Rerunning later?
 You can do either. Which one is better depends on how long the break is.
